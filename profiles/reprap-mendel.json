@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "name": "reprap-mendel",
+  "metadata": { "type": "machine", "setting_version": 22 },
+  "overrides": {
+    "machine_name": { "default_value": "reprap-mendel" },
+    "machine_width": { "default_value": 400 },
+    "machine_depth": { "default_value": 400 },
+    "machine_height": { "default_value": 400 },
+    "layer_height": { "default_value": 0.2 },
+    "infill_sparse_density": { "default_value": 20 },
+    "support_enable": { "default_value": false }
+  }
+}

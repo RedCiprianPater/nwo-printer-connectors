@@ -1,0 +1,34 @@
+{
+  "name": "RepRap Mendel — NWO Robotics",
+  "version": 2,
+  "metadata": {
+    "type": "machine",
+    "author": "NWO Robotics"
+  },
+  "overrides": {
+    "machine_name": { "default_value": "RepRap Mendel NWO" },
+    "machine_width": { "default_value": 200 },
+    "machine_depth": { "default_value": 200 },
+    "machine_height": { "default_value": 200 },
+    "machine_heated_bed": { "default_value": true },
+    "machine_nozzle_size": { "default_value": 0.4 },
+    "machine_start_gcode": { "default_value": "G28\nG29\nG1 Z5 F3000\nG92 E0" },
+    "machine_end_gcode": { "default_value": "G91\nG1 E-2 F2700\nG1 Z5\nG90\nM104 S0\nM140 S0\nM84" },
+    "layer_height": { "default_value": 0.2 },
+    "layer_height_0": { "default_value": 0.25 },
+    "infill_sparse_density": { "default_value": 30 },
+    "infill_pattern": { "default_value": "gyroid" },
+    "wall_count": { "default_value": 3 },
+    "top_layers": { "default_value": 5 },
+    "bottom_layers": { "default_value": 4 },
+    "speed_print": { "default_value": 60 },
+    "speed_travel": { "default_value": 150 },
+    "speed_layer_0": { "default_value": 20 },
+    "material_print_temperature": { "default_value": 215 },
+    "material_bed_temperature": { "default_value": 55 },
+    "retraction_amount": { "default_value": 4.5 },
+    "retraction_speed": { "default_value": 45 },
+    "support_enable": { "default_value": false },
+    "support_angle": { "default_value": 45 }
+  }
+}
